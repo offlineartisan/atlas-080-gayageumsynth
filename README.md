@@ -1,10 +1,16 @@
 # atlas-080-gayageumsynth
 
-Digital waveguide 12-string Korean gayageum synth
+**Silk bridge** · Pluck strings through a resonant wooden body.
+
+![Atlas 080 Silk bridge CLAP editor with Pluck, Bend, Damping and Bloom controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [dhilowitz/GayageumSynth](https://github.com/dhilowitz/GayageumSynth) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Digital waveguide 12-string Korean gayageum synth
 
 ## Download (Linux & macOS CLAP)
 
