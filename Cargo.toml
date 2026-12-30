@@ -1,6 +1,6 @@
 [package]
 name = "atlas-080-gayageumsynth"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Digital waveguide 12-string Korean gayageum synth"
